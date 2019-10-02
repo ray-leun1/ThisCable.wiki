@@ -11,12 +11,16 @@ ThisCable is a Discord clone used for live chat. Users can engage in one-on-one 
 * Users can create Servers
 * The Creator of a Server is the Server Admin, who has special permissions to modify the Server
 * Users can join Servers through invite links
+* Admins can assign Users Server Roles to grant specific Permissions (access to Channels)
+* Servers have two default roles: Admin and Member
 
 ### 4. Channels (10/12/2019, 2 days)
 * Channels compose a Server
-* Users have permissions to view Channels
+* Users have Permission to view Channels through their Roles
 * Users can send Messages in Channels that they can view
 * Users who can view a Channel can view Messages in the Channel
+* Admins have access to all Channels in the Server
+* Members have access to all Channels in the Server by default (editable by Admins)
 
 ### 5. Live Chat (10/14/2019, 2 days)
 * Messages are viewable after being sent with no need to re-render
@@ -31,6 +35,5 @@ ThisCable is a Discord clone used for live chat. Users can engage in one-on-one 
 ### 7. Production README (10/17/2019, 1 day)
 
 ### 8. Bonuses
-* Server Roles can be assigned to Users to grant specific permissions
 * Users can create Group Chats, which are Direct Messages with multiple Users and with a Server Admin
 * Users can add each other as Friends, from which they can access Direct Messages
