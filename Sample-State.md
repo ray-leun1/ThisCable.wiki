@@ -60,42 +60,42 @@
         body: "I'm raelly hungry, could go for some pizza",
         author_id: 2,
         channel_id: 1,
-        timePosted: "2019-09-28 01:35:02 -0700"
+        timePosted: Date Sat Sep 28 2019 01:35:02 GMT-0700 (Pacific Daylight Time)
       },
       2: {
         id: 2,
         body: "Not nails? xD",
         author_id: 1,
         channel_id: 1,
-        timePosted: "2019-09-28 01:38:16 -0700"
+        timePosted: Date Sat Sep 28 2019 01:38:16 GMT-0700 (Pacific Daylight Time)
       },
       3: {
         id: 3,
         body: "Same, still at work >_<",
         author_id: 3,
         channel_id: 1,
-        timePosted: "2019-09-28 01:47:07 -0700"
+        timePosted: Date Sat Sep 28 2019 01:47:07 GMT-0700 (Pacific Daylight Time)
       },
       4: {
         id: 4,
         body: "Did you eat anything today??",
         author_id: 3,
         channel_id: 3,
-        timePosted: "2019-09-28 01:48:38 -0700"
+        timePosted: Date Sat Sep 28 2019 01:48:38 GMT-0700 (Pacific Daylight Time)
       },
       5: {
         id: 5,
         body: "Nooo kisaa",
         author_id: 1,
         channel_id: 3,
-        timePosted: "2019-09-28 01:49:13 -0700"
+        timePosted: Date Sat Sep 28 2019 01:49:13 GMT-0700 (Pacific Daylight Time)
       },
       6: {
         id: 6,
         body: "Anyone up for some AMQ?",
         author_id: 2,
         channel_id: 2,
-        timePosted: "2019-09-28 02:22:49 -0700"
+        timePosted: Date Sat Sep 28 2019 02:22:49 GMT-0700 (Pacific Daylight Time)
       }
     }
   },
